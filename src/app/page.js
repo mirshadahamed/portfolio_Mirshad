@@ -1,35 +1,26 @@
-'use client';
-
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
-import Footer from "./components/Footer";
-import Services from "./components/Services";
-import About from "./components/About";
 import Projects from "./components/Project";
+import Services from "./components/Services";
 import ContactMe from "./components/ContactMe";
+import Footer from "./components/Footer";
 
 export default function Home() {
+  // The resume link appears once public/resume.pdf exists (checked at build time).
+  const hasResume = existsSync(join(process.cwd(), "public", "resume.pdf"));
+
   return (
-    <div className="bg-black text-white min-h-screen">
-      <Header />
-      <section id="home">
+    <>
+      <Header hasResume={hasResume} />
+      <main>
         <Hero />
-      </section>
-      <section id="services">
-        <Services />
-      </section>
-      <section id="projects">
         <Projects />
-      </section>
-      {/* 
-      <section id="about">
-        <About />
-      </section>
-      */}
-      <section id="contact">
+        <Services />
         <ContactMe />
-      </section>
-      <Footer />
-    </div>
+      </main>
+      <Footer hasResume={hasResume} />
+    </>
   );
 }

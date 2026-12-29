@@ -1,28 +1,24 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Archivo } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const archivo = Archivo({
+  variable: "--font-archivo",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  axes: ["wdth"],
 });
 
 export const metadata = {
-  title: 'Mirshad Ahamed ',
-  description: 'Portfolio website of Mirshad Ahamed, a Full Stack Developer',
+  title: "Mirshad Ahamed, Full Stack Developer",
+  description:
+    "Portfolio of Mirshad Ahamed, a full stack developer in Sri Lanka building web and mobile applications.",
 };
+
+export const viewport = { themeColor: "#0a0a0c" };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <head />
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
-      </body>
+    <html lang="en" className={archivo.variable}>
+      <body>{children}</body>
     </html>
   );
 }
