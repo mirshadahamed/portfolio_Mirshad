@@ -16,8 +16,7 @@ const projects = [
     href: "https://student-os-ten-rho.vercel.app",
     link: "Visit live site",
     image: studentOs,
-    bg: "#0f4a33",
-    ink: "#ffffff",
+    bg: "#0d3b54",
   },
   {
     title: "SM Motors",
@@ -29,8 +28,7 @@ const projects = [
     href: "https://github.com/mirshadahamed/SM-Motors",
     link: "View code",
     image: smMotors,
-    bg: "#a81a20",
-    ink: "#ffffff",
+    bg: "#0a2a42",
   },
   {
     title: "Bucksy",
@@ -42,8 +40,7 @@ const projects = [
     href: "https://github.com/mirshadahamed/Bucksy",
     link: "View code",
     image: bucksy,
-    bg: "#33256e",
-    ink: "#ffffff",
+    bg: "#11495f",
   },
   {
     title: "ThinkEdge",
@@ -55,8 +52,7 @@ const projects = [
     href: "https://github.com/mirshadahamed/ThinkEdge",
     link: "View code",
     image: thinkEdge,
-    bg: "#0c5a55",
-    ink: "#ffffff",
+    bg: "#0c3350",
   },
 ];
 
@@ -65,7 +61,7 @@ export default function Projects() {
     <section id="projects" className="work">
       <h2>Selected work</h2>
       {projects.map((p) => (
-        <article key={p.title} className="panel" style={{ background: p.bg, color: p.ink }}>
+        <article key={p.title} className="panel" style={{ background: p.bg }}>
           <div className="panel-text">
             <p>{p.kind}</p>
             <h3>{p.title}</h3>

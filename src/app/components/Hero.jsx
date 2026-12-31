@@ -5,18 +5,19 @@ import portrait from "../../public/asserts/my_photo.png";
 export default function Hero() {
   return (
     <section id="home" className="hero">
-      <HeroScene />
-      <h1 aria-label="Mirshad Ahamed">
-        <span className="hero-first" aria-hidden="true">Mirshad</span>
-        <span className="hero-last" aria-hidden="true">Ahamed</span>
-      </h1>
-      <Image
-        className="hero-photo"
-        src={portrait}
-        alt="Mirshad Ahamed in a dark blazer and glasses"
-        priority
-        sizes="(max-width: 760px) 90vw, 50vw"
-      />
+      <HeroScene>
+        <h1 aria-label="Mirshad Ahamed">
+          <span className="hero-first" aria-hidden="true">Mirshad</span>
+          <span className="hero-last" aria-hidden="true">Ahamed</span>
+        </h1>
+        <Image
+          className="hero-photo"
+          src={portrait}
+          alt="Mirshad Ahamed in a dark blazer and glasses"
+          priority
+          sizes="(max-width: 760px) 90vw, 50vw"
+        />
+      </HeroScene>
       <div className="hero-intro">
         <p>
           Full stack developer building calm, high-performance web and mobile

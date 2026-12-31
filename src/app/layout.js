@@ -13,7 +13,7 @@ export const metadata = {
     "Portfolio of Mirshad Ahamed, a full stack developer in Sri Lanka building web and mobile applications.",
 };
 
-export const viewport = { themeColor: "#0a0a0c" };
+export const viewport = { themeColor: "#07090c" };
 
 export default function RootLayout({ children }) {
   return (
