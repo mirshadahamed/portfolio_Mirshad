@@ -82,7 +82,17 @@ main > section:not(.hero) { padding: clamp(72px, 8.5vw, 136px) var(--gutter); }
   padding: 0 var(--gutter);
 }
 .hero-text { position: relative; z-index: 1; padding-top: 40px; }
-.hero h1 { max-width: 8em; font-size: clamp(46px, 6.6vw, 104px); letter-spacing: -.05em; line-height: .98; }
+.hero h1 { max-width: 8em; font-size: clamp(46px, 6.6vw, 104px); letter-spacing: -.05em; line-height: 1.08; }
+/* marker stroke behind the name, drawn from left to right on load */
+.name {
+  padding: 0 .1em 0 .07em;
+  background: linear-gradient(var(--accent), var(--accent)) 0 50% / 100% .96em no-repeat;
+  color: var(--bg);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  animation: mark .7s .25s cubic-bezier(.2, .7, .2, 1) backwards;
+}
+@keyframes mark { from { background-size: 0 .96em; color: var(--text); } }
 .hero-status { display: flex; align-items: center; gap: 10px; margin-bottom: 22px; font-weight: 500; }
 .hero-status::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
 .hero-role { max-width: 27em; margin: 26px 0 32px; color: var(--muted); font-size: clamp(18px, 1.5vw, 22px); line-height: 1.5; }

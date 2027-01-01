@@ -13,7 +13,7 @@ export default function Hero({ hasResume }) {
     <section id="home" className="hero">
       <div className="hero-text">
         <p className="hero-status">Available for work</p>
-        <h1>Hi, I&apos;m Mirshad Ahamed.</h1>
+        <h1>Hi, I&apos;m <span className="name">Mirshad Ahamed</span></h1>
         <p className="hero-role">
           A full stack developer in Sri Lanka, building calm, high-performance
           web and mobile products.
