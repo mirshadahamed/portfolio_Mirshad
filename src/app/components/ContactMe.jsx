@@ -8,9 +8,10 @@ export default function ContactMe() {
   return (
     <section id="contact" className="contact">
       <div className="contact-info">
-        <h2>Got a project in mind?</h2>
-        <p className="contact-lead">
-          Tell me what you&apos;re building and I&apos;ll get back to you within 24 hours.
+        <h2>Let&apos;s work together</h2>
+        <p className="lead">
+          I&apos;m open to new projects, freelance and full-time roles. Write to
+          me and I&apos;ll get back to you within 24 hours.
         </p>
         <dl>
           <div>
